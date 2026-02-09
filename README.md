@@ -117,7 +117,7 @@ index=main sourcetype=access_combined
 
 ```bash
 # Install from GitHub
-claude plugin add github:grandcamel/Splunk-Assistant-Skills
+claude plugin marketplace add grandcamel/Splunk-Assistant-Skills
 ```
 
 ### Option B: Manual Installation
